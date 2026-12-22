@@ -1,6 +1,6 @@
 # Tour Guide
 
-![License](https://img.shields.io/badge/license-MIT-blue.svg) [![Latest Stable Version](https://img.shields.io/packagist/v/datlechin/flarum-simple-tour-guide.svg)](https://packagist.org/packages/datlechin/flarum-simple-tour-guide) [![Total Downloads](https://img.shields.io/packagist/dt/datlechin/flarum-simple-tour-guide.svg)](https://packagist.org/packages/datlechin/flarum-simple-tour-guide)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE.md) [![Latest Stable Version](https://img.shields.io/packagist/v/datlechin/flarum-simple-tour-guide.svg)](https://packagist.org/packages/datlechin/flarum-simple-tour-guide) [![Total Downloads](https://img.shields.io/packagist/dt/datlechin/flarum-simple-tour-guide.svg)](https://packagist.org/packages/datlechin/flarum-simple-tour-guide) [![Sponsor](https://img.shields.io/github/sponsors/datlechin?logo=githubsponsors&label=Sponsor)](https://github.com/sponsors/datlechin)
 
 Guided tours that walk new members through your forum. Each step points at
 something on the page and says what it is.
@@ -87,13 +87,12 @@ the order in the admin area and drag anything out of place.
 See [CHANGELOG.md](CHANGELOG.md). Version 2.0 is a rewrite for Flarum 2 with
 breaking changes; read the upgrade notes above before updating.
 
+## Sponsors
+
+If this extension is useful to you, you can sponsor the work via [GitHub Sponsors](https://github.com/sponsors/datlechin) or [Buy Me a Coffee](https://buymeacoffee.com/ngoquocdat).
+
 ## Links
 
 - [Packagist](https://packagist.org/packages/datlechin/flarum-simple-tour-guide)
 - [GitHub](https://github.com/datlechin/flarum-simple-tour-guide)
 - [Discuss](https://discuss.flarum.org/d/33683)
-
-## Support
-
-If this extension is useful to you, you can sponsor its development at
-https://github.com/sponsors/datlechin.
